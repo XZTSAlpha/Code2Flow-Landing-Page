@@ -39,7 +39,7 @@ const examples = {
     <span class="tok-type">int</span> data[] = {<span class="tok-num">3</span>, <span class="tok-num">7</span>, <span class="tok-num">2</span>, <span class="tok-num">9</span>, <span class="tok-num">5</span>};
     <span class="tok-type">size_t</span> n = <span class="tok-kw">sizeof</span>(data) / <span class="tok-kw">sizeof</span>(data[<span class="tok-num">0</span>]);
 
-    <span class="tok-fn">printf</span>(<span class="tok-str">"Sum: %d\n"</span>, <span class="tok-fn">sum_array</span>(data, n));
+    <span class="tok-fn">printf</span>(<span class="tok-str">"Sum: %d"</span>, <span class="tok-fn">sum_array</span>(data, n));
     <span class="tok-kw">return</span> <span class="tok-num">0</span>;
 }`,
         captionMain: 'Точка входа main(): инициализация и вывод результата',
@@ -123,7 +123,7 @@ const examples = {
     <span class="tok-type">int</span> data[] = {<span class="tok-num">3</span>, <span class="tok-num">7</span>, <span class="tok-num">2</span>, <span class="tok-num">9</span>, <span class="tok-num">5</span>};
     <span class="tok-type">size_t</span> n = <span class="tok-kw">sizeof</span>(data) / <span class="tok-kw">sizeof</span>(data[<span class="tok-num">0</span>]);
 
-    <span class="tok-fn">printf</span>(<span class="tok-str">"Max: %d\n"</span>, <span class="tok-fn">find_max</span>(data, n));
+    <span class="tok-fn">printf</span>(<span class="tok-str">"Max: %d"</span>, <span class="tok-fn">find_max</span>(data, n));
     <span class="tok-kw">return</span> <span class="tok-num">0</span>;
 }`,
         captionMain: 'Точка входа main(): инициализация и вывод результата',
